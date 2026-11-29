@@ -28,9 +28,18 @@ python -m scripts.setup.check_setup
 ## Structure
 
 ```
-assistant/   config, models, Gemini client, ChromaDB chunk store, dataset, sources
-scripts/     one runnable step per part of the session
-data/        corpus, chunks, index, evaluation set and chroma/ (not committed)
+assistant/
+  core/         config, Gemini client, data models
+  data/         dataset files, ChromaDB chunk store, vectors
+  retrieval/    shortlist, source block
+  rerank/       judge prompts, reranker
+  evaluation/   hit counts, recall@k, MRR, NDCG
+  indexes/      HNSW, IVF and IVF-PQ measured against exact search
+  patterns/     corrective RAG grading
+scripts/
+  setup/        build the ChromaDB store, check the data
+  a_ … h_       one runnable step per part of the session
+data/           corpus, chunks, index, evaluation set and chroma/ (not committed)
 ```
 
-Run every script from the repo root with `python -m scripts.<name>`.
+Run every script from the repo root with `python -m scripts.<name>`, e.g. `python -m scripts.b_headroom`.
