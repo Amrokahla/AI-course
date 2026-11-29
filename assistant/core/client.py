@@ -2,20 +2,20 @@
 
 from google import genai
 
-from assistant.core.settings import CHAT, GOOGLE_API_KEY, MODEL, NO_THINK
+from assistant.core.settings import settings
 
 
 class Gemini:
     def __init__(self):
-        self.client = genai.Client(api_key=GOOGLE_API_KEY)
+        self.client = genai.Client(api_key=settings.google_api_key)
 
     def embed_query(self, text):
         r = self.client.models.embed_content(
-            model=MODEL, contents=text,
+            model=settings.embed_model, contents=text,
             config={"task_type": "RETRIEVAL_QUERY"})
         return r.embeddings[0].values
 
     def generate(self, prompt):
         r = self.client.models.generate_content(
-            model=CHAT, contents=prompt, config=NO_THINK)
+            model=settings.chat_model, contents=prompt, config=settings.no_think)
         return r.text.strip()

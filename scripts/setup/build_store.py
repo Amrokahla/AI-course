@@ -2,7 +2,7 @@
 
 import numpy as np
 
-from assistant.core.settings import CHROMA_DIR, DATA
+from assistant.core.settings import settings
 from assistant.data.dataset import Dataset
 from assistant.core.models import Chunk
 from assistant.data.store import ChunkStore
@@ -11,7 +11,7 @@ data = Dataset()
 store = ChunkStore()
 
 tags = {d["id"]: set(d["tags"]) for d in data.read("corpus.jsonl")}
-index = np.load(f"{DATA}/chunk_index.npz")
+index = np.load(f"{settings.data_dir}/chunk_index.npz")
 
 chunks = []
 for j, r in enumerate(data.read("chunks.jsonl")):
@@ -20,4 +20,4 @@ for j, r in enumerate(data.read("chunks.jsonl")):
                         tags=tags[r["doc_id"]]))
 
 store.add(chunks, index["vectors"])
-print(store.count(), "chunks stored in", CHROMA_DIR)
+print(store.count(), "chunks stored in", settings.chroma_dir)

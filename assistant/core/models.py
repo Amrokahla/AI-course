@@ -1,21 +1,19 @@
 # Data models: Chunk and Question.
 
-from dataclasses import dataclass
+from pydantic import BaseModel
 
 
-@dataclass
-class Chunk:
+class Chunk(BaseModel):
     id: str
     doc_id: str
     title: str
     part: int
     url: str
     text: str
-    tags: set
+    tags: set[str]
 
 
-@dataclass
-class Question:
+class Question(BaseModel):
     id: int
     title: str
     doc_id: str

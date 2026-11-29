@@ -2,7 +2,7 @@
 
 import numpy as np
 
-from assistant.core.settings import DATA
+from assistant.core.settings import settings
 
 
 class Vectors:
@@ -10,7 +10,7 @@ class Vectors:
         self.gemini = gemini
 
     def chunks(self):
-        return np.load(f"{DATA}/chunk_index.npz")["vectors"]
+        return np.load(f"{settings.data_dir}/chunk_index.npz")["vectors"]
 
     def queries(self, questions):
         return np.stack([np.asarray(self.gemini.embed_query(q.title), "float32")
