@@ -1,9 +1,9 @@
+from assistant.config import CHROMA_COLLECTION
 from assistant.dataset import Dataset
-from assistant.settings import settings
 from assistant.store import ChunkStore
 
-store = ChunkStore(settings)
-questions = Dataset(settings).questions()
+store = ChunkStore()
+questions = Dataset().questions()
 
-print(store.count(), "chunks in", settings.chroma_collection)
+print(store.count(), "chunks in", CHROMA_COLLECTION)
 print(len(questions), "questions")

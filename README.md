@@ -28,7 +28,7 @@ python -m scripts.check_setup
 ## Structure
 
 ```
-assistant/   settings, models, Gemini client, ChromaDB chunk store, dataset, sources
+assistant/   config, models, Gemini client, ChromaDB chunk store, dataset, sources
 scripts/     one runnable step per part of the session
 data/        corpus, chunks, index, evaluation set and chroma/ (not committed)
 ```

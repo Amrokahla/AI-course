@@ -1,4 +1,4 @@
 chromadb
 google-genai
 numpy
-pydantic-settings
+python-dotenv
