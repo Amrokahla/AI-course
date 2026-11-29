@@ -222,3 +222,5 @@ __marimo__/
 
 test/
 test.py
+data/*
+!data/.gitkeep
