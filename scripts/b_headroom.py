@@ -1,0 +1,22 @@
+from assistant.client import Gemini
+from assistant.dataset import Dataset
+from assistant.shortlist import Shortlist
+from assistant.store import ChunkStore
+
+store = ChunkStore()
+shortlist = Shortlist(Gemini(), store)
+questions = Dataset().questions()
+
+base = ceiling = available = 0
+for q in questions:
+    tags = store.tags(q.own)
+    hits = [shortlist.relevant(c, tags) for c in shortlist.pick(q.title, q.own)]
+
+    base += sum(hits[:5])
+    ceiling += min(5, sum(hits))
+    available += sum(hits)
+
+n = len(questions)
+print("top 5 as retrieval ordered them:", round(base / n, 2), "of 5")
+print("top 5 if perfectly re-ordered:  ", round(ceiling / n, 2), "of 5")
+print("relevant chunks sitting in the 20:", round(available / n, 1))
