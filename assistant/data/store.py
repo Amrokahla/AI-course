@@ -2,15 +2,15 @@
 
 import chromadb
 
-from assistant.core.settings import settings
+from assistant.core.settings import CHROMA_COLLECTION, CHROMA_DIR
 from assistant.core.models import Chunk
 
 
 class ChunkStore:
     def __init__(self):
-        client = chromadb.PersistentClient(path=settings.chroma_dir)
+        client = chromadb.PersistentClient(path=CHROMA_DIR)
         self.collection = client.get_or_create_collection(
-            name=settings.chroma_collection,
+            name=CHROMA_COLLECTION,
             metadata={"hnsw:space": "ip", "hnsw:M": 48,
                       "hnsw:construction_ef": 400, "hnsw:search_ef": 1000})
 

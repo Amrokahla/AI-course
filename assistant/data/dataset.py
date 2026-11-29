@@ -2,17 +2,17 @@
 
 import json
 
-from assistant.core.settings import settings
+from assistant.core.settings import DATA
 from assistant.core.models import Question
 
 
 class Dataset:
     def read(self, name):
-        with open(f"{settings.data_dir}/{name}", encoding="utf-8") as handle:
+        with open(f"{DATA}/{name}", encoding="utf-8") as handle:
             return [json.loads(line) for line in handle]
 
     def write(self, name, rows):
-        with open(f"{settings.data_dir}/{name}", "w", encoding="utf-8") as handle:
+        with open(f"{DATA}/{name}", "w", encoding="utf-8") as handle:
             for row in rows:
                 handle.write(json.dumps(row, ensure_ascii=False) + "\n")
 
