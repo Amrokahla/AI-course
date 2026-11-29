@@ -1,7 +1,9 @@
+# Reads and writes the JSONL files in data/ and loads the evaluation questions.
+
 import json
 
-from assistant.config import DATA
-from assistant.models import Question
+from assistant.core.config import DATA
+from assistant.core.models import Question
 
 
 class Dataset:

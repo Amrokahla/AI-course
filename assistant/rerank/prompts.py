@@ -1,3 +1,5 @@
+# Judge prompts for the reranker: the 0-2 scale and the 0-10 scale.
+
 JUDGE = """Score how well each passage helps answer the question.
 
 Use this scale:

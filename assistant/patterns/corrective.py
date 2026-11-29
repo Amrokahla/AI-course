@@ -1,3 +1,5 @@
+# RetrievalGrader: Corrective RAG's correct / ambiguous / incorrect decision.
+
 class RetrievalGrader:
     def __init__(self, high=7, low=3):
         self.high = high

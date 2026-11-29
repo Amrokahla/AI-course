@@ -1,11 +1,13 @@
-from assistant.client import Gemini
-from assistant.dataset import Dataset
-from assistant.metrics import Metrics
-from assistant.prompts import FINE, JUDGE
-from assistant.ranking import Ranking
-from assistant.rerank import Reranker
-from assistant.shortlist import Shortlist
-from assistant.store import ChunkStore
+# Part E: recall curve and the recall@5 / MRR / NDCG@5 scoreboard.
+
+from assistant.core.client import Gemini
+from assistant.data.dataset import Dataset
+from assistant.evaluation.metrics import Metrics
+from assistant.rerank.prompts import FINE, JUDGE
+from assistant.evaluation.ranking import Ranking
+from assistant.rerank.reranker import Reranker
+from assistant.retrieval.shortlist import Shortlist
+from assistant.data.store import ChunkStore
 
 gemini = Gemini()
 store = ChunkStore()

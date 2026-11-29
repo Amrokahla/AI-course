@@ -1,3 +1,5 @@
+# Ranking metrics: recall@k, reciprocal rank, DCG and NDCG.
+
 import math
 
 

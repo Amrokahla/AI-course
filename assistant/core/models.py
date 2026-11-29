@@ -1,3 +1,5 @@
+# Data models: Chunk and Question.
+
 from dataclasses import dataclass
 
 

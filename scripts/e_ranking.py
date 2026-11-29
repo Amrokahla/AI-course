@@ -1,4 +1,6 @@
-from assistant.ranking import Ranking
+# Part E: recall@k, reciprocal rank and NDCG on two toy rankings.
+
+from assistant.evaluation.ranking import Ranking
 
 ranking = Ranking()
 a = [0, 0, 1, 1, 2]

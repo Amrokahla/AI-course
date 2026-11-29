@@ -1,9 +1,11 @@
+# Loads the Session 10 chunks and vectors into ChromaDB. Run once.
+
 import numpy as np
 
-from assistant.config import CHROMA_DIR, DATA
-from assistant.dataset import Dataset
-from assistant.models import Chunk
-from assistant.store import ChunkStore
+from assistant.core.config import CHROMA_DIR, DATA
+from assistant.data.dataset import Dataset
+from assistant.core.models import Chunk
+from assistant.data.store import ChunkStore
 
 data = Dataset()
 store = ChunkStore()

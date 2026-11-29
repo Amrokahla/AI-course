@@ -1,3 +1,5 @@
+# Reranker: rates a shortlist with the chat model in one call and re-orders it.
+
 class Reranker:
     def __init__(self, gemini):
         self.gemini = gemini

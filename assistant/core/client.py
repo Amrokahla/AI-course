@@ -1,6 +1,8 @@
+# Gemini wrapper: embeds queries and generates text.
+
 from google import genai
 
-from assistant.config import CHAT, GOOGLE_API_KEY, MODEL, NO_THINK
+from assistant.core.config import CHAT, GOOGLE_API_KEY, MODEL, NO_THINK
 
 
 class Gemini:

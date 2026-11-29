@@ -1,10 +1,12 @@
-from assistant.client import Gemini
-from assistant.dataset import Dataset
-from assistant.metrics import Metrics
-from assistant.prompts import FINE, JUDGE
-from assistant.rerank import Reranker
-from assistant.shortlist import Shortlist
-from assistant.store import ChunkStore
+# Part D: top-5 hits after reranking, on the 0-2 and 0-10 scales.
+
+from assistant.core.client import Gemini
+from assistant.data.dataset import Dataset
+from assistant.evaluation.metrics import Metrics
+from assistant.rerank.prompts import FINE, JUDGE
+from assistant.rerank.reranker import Reranker
+from assistant.retrieval.shortlist import Shortlist
+from assistant.data.store import ChunkStore
 
 gemini = Gemini()
 store = ChunkStore()

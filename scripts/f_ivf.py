@@ -1,7 +1,9 @@
-from assistant.client import Gemini
-from assistant.dataset import Dataset
-from assistant.indexes import IndexBench
-from assistant.vectors import Vectors
+# Part F: IVF recall@20 as more cells are probed.
+
+from assistant.core.client import Gemini
+from assistant.data.dataset import Dataset
+from assistant.indexes.bench import IndexBench
+from assistant.data.vectors import Vectors
 
 vectors = Vectors(Gemini())
 bench = IndexBench(vectors.chunks(), vectors.queries(Dataset().questions()))

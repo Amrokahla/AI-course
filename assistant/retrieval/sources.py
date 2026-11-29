@@ -1,3 +1,5 @@
+# Sources: builds the numbered source block and parses citations (Session 10).
+
 class Sources:
     def block(self, chunks):
         return "\n\n".join(f"[{n}] {c.title}\n{c.text}"

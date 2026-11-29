@@ -1,3 +1,5 @@
+# IndexBench: builds HNSW, IVF and IVF-PQ indexes and measures recall against exact search.
+
 import chromadb
 import faiss
 import numpy as np

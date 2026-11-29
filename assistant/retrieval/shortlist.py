@@ -1,3 +1,5 @@
+# Shortlist: the top 20 chunks for a question, and the tag-based relevance proxy.
+
 class Shortlist:
     def __init__(self, gemini, store):
         self.gemini = gemini

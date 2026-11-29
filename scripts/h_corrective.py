@@ -1,10 +1,12 @@
-from assistant.client import Gemini
-from assistant.corrective import RetrievalGrader
-from assistant.dataset import Dataset
-from assistant.prompts import FINE
-from assistant.rerank import Reranker
-from assistant.shortlist import Shortlist
-from assistant.store import ChunkStore
+# Part H: route the twenty questions as Corrective RAG would.
+
+from assistant.core.client import Gemini
+from assistant.patterns.corrective import RetrievalGrader
+from assistant.data.dataset import Dataset
+from assistant.rerank.prompts import FINE
+from assistant.rerank.reranker import Reranker
+from assistant.retrieval.shortlist import Shortlist
+from assistant.data.store import ChunkStore
 
 gemini = Gemini()
 shortlist = Shortlist(gemini, ChunkStore())

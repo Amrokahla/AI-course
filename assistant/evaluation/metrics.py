@@ -1,3 +1,5 @@
+# Metrics: top-5 hit count for a reranker, and graded runs for ranking metrics.
+
 class Metrics:
     def __init__(self, store, shortlist, reranker, questions):
         self.store = store

@@ -1,3 +1,5 @@
+# Settings read from .env: API key, model names and data paths.
+
 import os
 
 from dotenv import load_dotenv

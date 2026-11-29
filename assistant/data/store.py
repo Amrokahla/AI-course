@@ -1,7 +1,9 @@
+# ChunkStore: chunks and their vectors in ChromaDB, searched by similarity.
+
 import chromadb
 
-from assistant.config import CHROMA_COLLECTION, CHROMA_DIR
-from assistant.models import Chunk
+from assistant.core.config import CHROMA_COLLECTION, CHROMA_DIR
+from assistant.core.models import Chunk
 
 
 class ChunkStore:

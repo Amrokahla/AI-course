@@ -1,9 +1,11 @@
-from assistant.client import Gemini
-from assistant.dataset import Dataset
-from assistant.prompts import JUDGE
-from assistant.rerank import Reranker
-from assistant.shortlist import Shortlist
-from assistant.store import ChunkStore
+# Part C: rerank one question's shortlist with the 0-2 judge.
+
+from assistant.core.client import Gemini
+from assistant.data.dataset import Dataset
+from assistant.rerank.prompts import JUDGE
+from assistant.rerank.reranker import Reranker
+from assistant.retrieval.shortlist import Shortlist
+from assistant.data.store import ChunkStore
 
 gemini = Gemini()
 shortlist = Shortlist(gemini, ChunkStore())

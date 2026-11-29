@@ -1,3 +1,5 @@
+# Part A: the three warm-up snippets.
+
 import math
 
 s = {"a": 1, "c": 0, "b": 2}

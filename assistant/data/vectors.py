@@ -1,6 +1,8 @@
+# Loads the chunk vectors from disk and embeds the evaluation questions.
+
 import numpy as np
 
-from assistant.config import DATA
+from assistant.core.config import DATA
 
 
 class Vectors:

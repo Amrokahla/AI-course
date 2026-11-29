@@ -21,8 +21,8 @@ Put your Google AI Studio key in `.env` as `GOOGLE_API_KEY`, and copy the files 
 Load the chunks and their vectors into ChromaDB once, then check:
 
 ```bash
-python -m scripts.build_store
-python -m scripts.check_setup
+python -m scripts.setup.build_store
+python -m scripts.setup.check_setup
 ```
 
 ## Structure

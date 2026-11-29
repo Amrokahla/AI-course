@@ -1,7 +1,9 @@
-from assistant.client import Gemini
-from assistant.dataset import Dataset
-from assistant.shortlist import Shortlist
-from assistant.store import ChunkStore
+# Part B: retrieval's top 5 against the best possible re-ordering of the top 20.
+
+from assistant.core.client import Gemini
+from assistant.data.dataset import Dataset
+from assistant.retrieval.shortlist import Shortlist
+from assistant.data.store import ChunkStore
 
 store = ChunkStore()
 shortlist = Shortlist(Gemini(), store)
