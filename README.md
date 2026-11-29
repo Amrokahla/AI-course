@@ -11,7 +11,7 @@ pip install -r requirements.txt
 cp .env.example .env
 ```
 
-Put your Google AI Studio key in `.env` as `GOOGLE_API_KEY`, and copy the files from earlier sessions into `data/`:
+Put your Google AI Studio key in `.env` as `GOOGLE_API_KEY`. The files from earlier sessions are already in `data/`:
 
 - `corpus.jsonl`
 - `chunks.jsonl`
@@ -39,7 +39,7 @@ assistant/
 scripts/
   setup/        build the ChromaDB store, check the data
   a_ … h_       one runnable step per part of the session
-data/           corpus, chunks, index, evaluation set and chroma/ (not committed)
+data/           corpus, chunks, index and evaluation set; chroma/ is built locally
 ```
 
 Run every script from the repo root with `python -m scripts.<name>`, e.g. `python -m scripts.b_headroom`.

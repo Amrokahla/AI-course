@@ -222,5 +222,5 @@ __marimo__/
 
 test/
 test.py
-data/*
-!data/.gitkeep
+data/chroma/
+data/decisions.jsonl
