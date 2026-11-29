@@ -29,7 +29,7 @@ python -m scripts.setup.check_setup
 
 ```
 assistant/
-  core/         config, Gemini client, data models
+  core/         settings, Gemini client, data models
   data/         dataset files, ChromaDB chunk store, vectors
   retrieval/    shortlist, source block
   rerank/       judge prompts, reranker
