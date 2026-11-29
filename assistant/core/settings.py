@@ -1,5 +1,6 @@
 # Settings read from .env: API key, model names and data paths.
 
+from pydantic import Field
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -7,11 +8,11 @@ class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env")
 
     google_api_key: str
-    embed_model: str
-    chat_model: str
-    data_dir: str
-    chroma_dir: str
-    chroma_collection: str
+    embed_model: str = Field(default="gemini-embedding-001")
+    chat_model: str = Field(default="gemini-3.6-flash")
+    data_dir: str = Field(default="data")
+    chroma_dir: str = Field(default="data/chroma")
+    chroma_collection: str = Field(default="chunks")
 
 
 settings = Settings()
