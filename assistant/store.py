@@ -17,7 +17,7 @@ class ChunkStore:
     def add(self, chunks, vectors, batch=1000):
         for start in range(0, len(chunks), batch):
             part = chunks[start:start + batch]
-            self.collection.add(
+            self.collection.upsert(
                 ids=[c.id for c in part],
                 embeddings=vectors[start:start + batch],
                 documents=[c.text for c in part],
