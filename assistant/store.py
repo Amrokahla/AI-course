@@ -1,30 +1,42 @@
-import json
+import chromadb
 
-import numpy as np
-
-from assistant.settings import settings
+from assistant.models import Chunk
 
 
-def read_jsonl(path):
-    with open(path, encoding="utf-8") as handle:
-        return [json.loads(line) for line in handle]
+class ChunkStore:
+    def __init__(self, settings):
+        client = chromadb.PersistentClient(path=settings.chroma_dir)
+        self.collection = client.get_or_create_collection(
+            name=settings.chroma_collection,
+            metadata={"hnsw:space": "ip", "hnsw:M": 48,
+                      "hnsw:construction_ef": 400, "hnsw:search_ef": 1000})
 
+    def count(self):
+        return self.collection.count()
 
-def write_jsonl(path, rows):
-    with open(path, "w", encoding="utf-8") as handle:
-        for row in rows:
-            handle.write(json.dumps(row, ensure_ascii=False) + "\n")
+    def add(self, chunks, vectors, batch=1000):
+        for start in range(0, len(chunks), batch):
+            part = chunks[start:start + batch]
+            self.collection.add(
+                ids=[c.id for c in part],
+                embeddings=vectors[start:start + batch],
+                documents=[c.text for c in part],
+                metadatas=[{"doc_id": c.doc_id, "title": c.title,
+                            "part": c.part, "url": c.url,
+                            "tags": "|".join(sorted(c.tags))} for c in part])
 
+    def search(self, vector, k=5, exclude=None):
+        where = {"doc_id": {"$ne": exclude}} if exclude else None
+        r = self.collection.query(query_embeddings=[vector], n_results=k,
+                                  where=where)
+        return [self.to_chunk(i, text, meta) for i, text, meta in
+                zip(r["ids"][0], r["documents"][0], r["metadatas"][0])]
 
-def own_id(item):
-    return "ai-se-" + str(item["id"])
+    def tags(self, doc_id):
+        r = self.collection.get(where={"doc_id": doc_id}, limit=1)
+        return set(r["metadatas"][0]["tags"].split("|"))
 
-
-docs = read_jsonl(settings.data_dir / "corpus.jsonl")
-chunks = read_jsonl(settings.data_dir / "chunks.jsonl")
-questions = read_jsonl(settings.data_dir / "eval_set.jsonl")
-by_id = {d["id"]: d for d in docs}
-
-store = np.load(settings.data_dir / "chunk_index.npz", allow_pickle=False)
-chunk_index = store["vectors"]
-chunk_doc = list(store["doc_ids"])
+    def to_chunk(self, id, text, meta):
+        return Chunk(id=id, doc_id=meta["doc_id"], title=meta["title"],
+                     part=meta["part"], url=meta["url"], text=text,
+                     tags=set(meta["tags"].split("|")))

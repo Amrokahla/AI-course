@@ -1,3 +1,4 @@
+chromadb
 google-genai
 numpy
 pydantic-settings
