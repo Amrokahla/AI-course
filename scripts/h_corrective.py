@@ -15,7 +15,7 @@ grader = RetrievalGrader(high=7, low=3)
 
 routes = {"correct": 0, "ambiguous": 0, "incorrect": 0}
 for q in Dataset().questions():
-    picked = shortlist.pick(q.title, q.own)
+    picked = shortlist.pick(q.title, q.doc_id)
     routes[grader.grade(reranker.rate(q.title, picked, FINE))] += 1
 
 print(routes)

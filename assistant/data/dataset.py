@@ -17,5 +17,5 @@ class Dataset:
                 handle.write(json.dumps(row, ensure_ascii=False) + "\n")
 
     def questions(self):
-        return [Question(id=q["id"], title=q["title"], own=f"ai-se-{q['id']}")
+        return [Question(id=q["id"], title=q["title"], doc_id=f"ai-se-{q['id']}")
                 for q in self.read("eval_set.jsonl")]

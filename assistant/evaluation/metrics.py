@@ -10,22 +10,22 @@ class Metrics:
     def measure(self, template):
         kept = 0
         for q in self.questions:
-            tags = self.store.tags(q.own)
-            picked = self.shortlist.pick(q.title, q.own)
+            tags = self.store.tags(q.doc_id)
+            picked = self.shortlist.pick(q.title, q.doc_id)
             marks = self.reranker.rate(q.title, picked, template)
             order = self.reranker.order(picked, marks)
             kept += sum(self.shortlist.relevant(picked[i], tags) for i in order[:5])
         return kept / len(self.questions)
 
     def grades(self, q, picked, order):
-        tags = self.store.tags(q.own)
+        tags = self.store.tags(q.doc_id)
         return [len(tags & picked[i].tags) for i in order]
 
     def graded_runs(self, templates):
         runs = {"retrieval": []}
         runs.update({name: [] for name in templates})
         for q in self.questions:
-            picked = self.shortlist.pick(q.title, q.own)
+            picked = self.shortlist.pick(q.title, q.doc_id)
             if not any(self.grades(q, picked, range(len(picked)))):
                 continue
             runs["retrieval"].append(self.grades(q, picked, range(len(picked))))

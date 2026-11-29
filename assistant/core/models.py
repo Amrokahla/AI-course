@@ -18,4 +18,4 @@ class Chunk:
 class Question:
     id: int
     title: str
-    own: str
+    doc_id: str

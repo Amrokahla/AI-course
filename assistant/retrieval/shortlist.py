@@ -5,8 +5,8 @@ class Shortlist:
         self.gemini = gemini
         self.store = store
 
-    def pick(self, question, own=None, wide=20):
-        return self.store.search(self.gemini.embed_query(question), wide, own)
+    def pick(self, question, doc_id=None, wide=20):
+        return self.store.search(self.gemini.embed_query(question), wide, doc_id)
 
     def relevant(self, chunk, tags):
         return 1 if tags & chunk.tags else 0

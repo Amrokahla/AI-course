@@ -12,7 +12,7 @@ shortlist = Shortlist(gemini, ChunkStore())
 reranker = Reranker(gemini)
 
 q = Dataset().questions()[0]
-picked = shortlist.pick(q.title, q.own)
+picked = shortlist.pick(q.title, q.doc_id)
 marks = reranker.rate(q.title, picked, JUDGE)
 
 spread = {s: list(marks.values()).count(s) for s in (2, 1, 0)}

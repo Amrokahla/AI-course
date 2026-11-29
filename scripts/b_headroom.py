@@ -11,8 +11,8 @@ questions = Dataset().questions()
 
 base = ceiling = available = 0
 for q in questions:
-    tags = store.tags(q.own)
-    hits = [shortlist.relevant(c, tags) for c in shortlist.pick(q.title, q.own)]
+    tags = store.tags(q.doc_id)
+    hits = [shortlist.relevant(c, tags) for c in shortlist.pick(q.title, q.doc_id)]
 
     base += sum(hits[:5])
     ceiling += min(5, sum(hits))
