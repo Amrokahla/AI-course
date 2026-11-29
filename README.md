@@ -11,7 +11,7 @@ pip install -r requirements.txt
 cp .env.example .env
 ```
 
-Put your Google AI Studio key in `.env` as `GOOGLE_API_KEY`, and copy the files from earlier sessions into `data/`:
+Put your Google AI Studio key in `.env` as `GOOGLE_API_KEY` (the other values are read from `.env` by `assistant/settings.py`), and copy the files from earlier sessions into `data/`:
 
 - `corpus.jsonl`
 - `chunks.jsonl`
@@ -25,7 +25,7 @@ python -m scripts.check_setup
 ## Structure
 
 ```
-assistant/   the pipeline: config, client, store, search, sources
+assistant/   the pipeline: settings, client, store, search, sources
 scripts/     one runnable step per part of the session
 data/        corpus, chunks, index and evaluation set (not committed)
 ```

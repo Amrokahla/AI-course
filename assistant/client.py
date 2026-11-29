@@ -1,8 +1,5 @@
-import os
-
-from dotenv import load_dotenv
 from google import genai
 
-load_dotenv()
+from assistant.settings import settings
 
-client = genai.Client(api_key=os.environ["GOOGLE_API_KEY"])
+client = genai.Client(api_key=settings.google_api_key)

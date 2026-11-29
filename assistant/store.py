@@ -2,7 +2,7 @@ import json
 
 import numpy as np
 
-from assistant.config import DATA
+from assistant.settings import settings
 
 
 def read_jsonl(path):
@@ -20,11 +20,11 @@ def own_id(item):
     return "ai-se-" + str(item["id"])
 
 
-docs = read_jsonl(DATA / "corpus.jsonl")
-chunks = read_jsonl(DATA / "chunks.jsonl")
-questions = read_jsonl(DATA / "eval_set.jsonl")
+docs = read_jsonl(settings.data_dir / "corpus.jsonl")
+chunks = read_jsonl(settings.data_dir / "chunks.jsonl")
+questions = read_jsonl(settings.data_dir / "eval_set.jsonl")
 by_id = {d["id"]: d for d in docs}
 
-store = np.load(DATA / "chunk_index.npz", allow_pickle=False)
+store = np.load(settings.data_dir / "chunk_index.npz", allow_pickle=False)
 chunk_index = store["vectors"]
 chunk_doc = list(store["doc_ids"])
