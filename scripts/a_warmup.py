@@ -1,14 +1,14 @@
 # Part A: the three warm-up snippets.
 
-steps = 0
-while steps < 3:
-    steps += 1
-    print("step", steps)
+log = []
+for i in range(3):
+    log.append({"s": i})
+print(log[-1])
 
-call = {"name": "add", "args": {"a": 2, "b": 3}}
-f = {"add": lambda a, b: a + b}
-print(f[call["name"]](**call["args"]))
+rows = [{"t": 10}, {"t": 25}]
+print(sum(r["t"] for r in rows))
 
-out = {"results": ["a", "b"]}
-print("results" in out)
-print(len(out["results"]))
+seen = set()
+for x in "aba":
+    print(x, x in seen)
+    seen.add(x)

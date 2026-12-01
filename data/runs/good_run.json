@@ -1,0 +1,32 @@
+[
+ {
+  "step": 1,
+  "kind": "call",
+  "prompt": 165,
+  "reply": 21,
+  "total": 186,
+  "tool": "search_corpus",
+  "args": {
+   "query": "Prolog still used in AI"
+  }
+ },
+ {
+  "step": 2,
+  "kind": "call",
+  "prompt": 282,
+  "reply": 25,
+  "total": 307,
+  "tool": "read_document",
+  "args": {
+   "doc_id": "ai-se-1531"
+  }
+ },
+ {
+  "step": 3,
+  "kind": "answer",
+  "prompt": 548,
+  "reply": 146,
+  "total": 694,
+  "tool": null
+ }
+]

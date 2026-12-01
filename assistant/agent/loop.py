@@ -3,6 +3,7 @@
 from google.genai import types
 
 from assistant.agent.declarations import TOOLS
+from assistant.trace.record import StepRecorder
 from assistant.core.settings import settings
 
 NO_AFC = types.AutomaticFunctionCallingConfig(disable=True)
@@ -12,7 +13,7 @@ class Agent:
     def __init__(self, gemini, tools):
         self.gemini = gemini
         self.dispatch = tools.dispatch()
-        self.trace = []
+        self.recorder = StepRecorder()
 
     def config(self, mode=None):
         tool_config = None
@@ -31,7 +32,7 @@ class Agent:
 
     def run(self, goal, max_steps=6):
         history = [types.Content(role="user", parts=[types.Part(text=goal)])]
-        self.trace = []
+        self.recorder = StepRecorder()
 
         for step in range(1, max_steps + 1):
             reply = self.ask(history)
@@ -39,13 +40,12 @@ class Agent:
             history.append(reply.candidates[0].content)
 
             if not part.function_call:
-                self.trace.append({"step": step, "kind": "answer", "text": part.text.strip()})
+                self.recorder.record(step, reply, text=part.text.strip())
                 return part.text.strip()
 
             call = part.function_call
             result = self.dispatch[call.name](**dict(call.args))
-            self.trace.append({"step": step, "kind": "call", "tool": call.name,
-                               "args": dict(call.args), "result": result})
+            self.recorder.record(step, reply, call.name, dict(call.args), result)
             history.append(types.Content(role="user", parts=[
                 types.Part(function_response=types.FunctionResponse(name=call.name, response=result))]))
 
