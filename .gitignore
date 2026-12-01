@@ -225,3 +225,4 @@ test.py
 data/chroma/
 data/decisions.jsonl
 data/runs/my_run.json
+data/cache/

@@ -13,7 +13,9 @@ class Runs:
     def load(self, name):
         with open(self.path(name), encoding="utf-8") as handle:
             data = json.load(handle)
-        return data["trace"] if isinstance(data, dict) else data
+        if isinstance(data, dict) and "trace" in data:
+            return data["trace"]
+        return data
 
     def goal(self, name):
         with open(self.path(name), encoding="utf-8") as handle:

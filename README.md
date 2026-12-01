@@ -38,14 +38,15 @@ assistant/
   patterns/     corrective RAG grading
   agent/        corpus tools, tool declarations, the agent loop
   trace/        step records, reading and pricing recorded runs
+  cache/        response, semantic, embedding, retrieval, tool-result and session caches
 scripts/
   setup/        build the ChromaDB store, check the data
   goals.py      the goal the agent scripts work on
-  a_ … h_       one runnable step per part of this session
+  a_ … j_       one runnable step per part of this session
 data/           corpus, chunks, index and evaluation set; runs/ holds recorded agent runs; chroma/ is built locally
 ```
 
-Run every script from the repo root with `python -m scripts.<name>`, e.g. `python -m scripts.h_divergence`.
+Run every script from the repo root with `python -m scripts.<name>`, e.g. `python -m scripts.d_semantic_cache`.
 
 ## Branches
 
