@@ -36,10 +36,16 @@ assistant/
   evaluation/   hit counts, recall@k, MRR, NDCG
   indexes/      HNSW, IVF and IVF-PQ measured against exact search
   patterns/     corrective RAG grading
+  agent/        corpus tools, tool declarations, the agent loop
 scripts/
   setup/        build the ChromaDB store, check the data
-  a_ … h_       one runnable step per part of the session
+  goals.py      the goal the agent scripts work on
+  a_ … e_       one runnable step per part of this session
 data/           corpus, chunks, index and evaluation set; chroma/ is built locally
 ```
 
-Run every script from the repo root with `python -m scripts.<name>`, e.g. `python -m scripts.b_headroom`.
+Run every script from the repo root with `python -m scripts.<name>`, e.g. `python -m scripts.e_loop`.
+
+## Branches
+
+Each session has its own branch, `session-11`, `session-12` and so on. Check out the branch for the session you are in: `assistant/` holds everything built so far, and `scripts/` holds that session's runnable steps.

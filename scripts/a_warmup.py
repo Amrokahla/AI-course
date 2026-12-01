@@ -1,15 +1,14 @@
 # Part A: the three warm-up snippets.
 
-import math
+steps = 0
+while steps < 3:
+    steps += 1
+    print("step", steps)
 
-s = {"a": 1, "c": 0, "b": 2}
-order = sorted(s, key=s.get)
-print(order[::-1])
+call = {"name": "add", "args": {"a": 2, "b": 3}}
+f = {"add": lambda a, b: a + b}
+print(f[call["name"]](**call["args"]))
 
-hits = [0, 0, 1, 1, 2]
-first = hits.index(1) + 1
-print(1 / first)
-
-for r in (1, 2, 3, 4):
-    w = 1 / math.log2(r + 1)
-    print(r, round(w, 2))
+out = {"results": ["a", "b"]}
+print("results" in out)
+print(len(out["results"]))
