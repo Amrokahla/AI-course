@@ -1,21 +1,19 @@
 # Part A: the three warm-up snippets.
 
-seen = {}
-for q in "abaa":
-    if q in seen:
-        print(q, "from memory")
-    else:
-        seen[q] = q.upper()
-print(seen)
+spent = 0
+for cost in [40, 60, 80]:
+    if spent + cost > 100:
+        print("refused", cost)
+        break
+    spent += cost
+print(spent)
 
-a = (1.0, 0.0)
-b = (0.8, 0.6)
-dot = a[0]*b[0] + a[1]*b[1]
-print(round(dot, 2), dot >= 0.95)
+seen = set()
+for r in ["a", "b", "b"]:
+    if r in seen:
+        print("no progress")
+    seen.add(r)
 
-stored, ttl = 100, 30
-for now in (110, 125, 140):
-    if now - stored < ttl:
-        print(now, "fresh")
-    else:
-        print(now, "expired")
+src = "Loebner Prize, 2015"
+for w in ("2015", "capacity"):
+    print(w, w in src)
