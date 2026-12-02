@@ -1,6 +1,7 @@
 chromadb
 faiss-cpu
 google-genai
+mcp
 numpy
 pydantic-settings
 python-dotenv
