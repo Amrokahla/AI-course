@@ -1,7 +1,10 @@
 chromadb
 faiss-cpu
+fastapi
 google-genai
+httpx
 mcp
 numpy
 pydantic-settings
 python-dotenv
+uvicorn
