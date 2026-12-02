@@ -1,19 +1,16 @@
 # Part A: the three warm-up snippets.
 
-spent = 0
-for cost in [40, 60, 80]:
-    if spent + cost > 100:
-        print("refused", cost)
-        break
-    spent += cost
-print(spent)
+h = []
+for s in "abc":
+    h.append(s)
+    print(len(h), "".join(h))
 
-seen = set()
-for r in ["a", "b", "b"]:
-    if r in seen:
-        print("no progress")
-    seen.add(r)
+h = [1, 2, 3, 4, 5]
+k = 2
+print(h[-k:])
+print(sum(h[-k:]))
 
-src = "Loebner Prize, 2015"
-for w in ("2015", "capacity"):
-    print(w, w in src)
+with open("data/n.txt", "w") as f:
+    f.write("seen: 3")
+with open("data/n.txt") as f:
+    print(f.read())

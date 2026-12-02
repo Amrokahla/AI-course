@@ -41,14 +41,15 @@ assistant/
   cache/        response, semantic, embedding, retrieval, tool-result and session caches
   control/      step ceiling, budget, novelty check, deadline, cancel flag
   verify/       post-conditions, harness, judge, self-correction
+  memory/       context budget, scratchpad, summaries, memory that outlives a run
 scripts/
   setup/        build the ChromaDB store, check the data
   goals.py      the goal the agent scripts work on
-  a_ … h_       one runnable step per part of this session
+  a_ … g_       one runnable step per part of this session
 data/           corpus, chunks, index and evaluation set; runs/ holds recorded agent runs; chroma/ is built locally
 ```
 
-Run every script from the repo root with `python -m scripts.<name>`, e.g. `python -m scripts.f_judge`.
+Run every script from the repo root with `python -m scripts.<name>`, e.g. `python -m scripts.f_summary`.
 
 ## Branches
 
