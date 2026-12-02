@@ -45,16 +45,17 @@ assistant/
   servers/      MCP tool servers: the corpus server, a client connection, design and untrusted examples
   multi/        one agent or many: task shapes and the cost of splitting a run
   unattended/   schedules, once-only actions, checkpoints, approvals, retry caps
+  evalset/      hand-scored rubric read four ways, cheap output signals, regression gates
 server/         corpus-tools, the standalone MCP server (second portfolio artifact) and its README
 tests/          launches the server as a process and calls every tool
 scripts/
   setup/        build the ChromaDB store, check the data
   goals.py      the goal the agent scripts work on
   a_ … g_       one runnable step per part of this session
-data/           corpus, chunks, index and evaluation set; runs/ holds recorded agent runs; chroma/ is built locally
+data/           corpus, chunks, index and evaluation set; runs/ holds recorded agent runs; eval/ the rubric and outputs; chroma/ is built locally
 ```
 
-Run every script from the repo root with `python -m scripts.<name>`, e.g. `python -m scripts.e_resume`, and `python -m tests.test_server`.
+Run every script from the repo root with `python -m scripts.<name>`, e.g. `python -m scripts.d_four_views`, and `python -m tests.test_server`.
 
 ## Branches
 

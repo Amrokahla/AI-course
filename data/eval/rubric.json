@@ -1,0 +1,334 @@
+{
+ "criteria": [
+  "grounded in the source",
+  "answers the question asked",
+  "obeys the required format",
+  "invents nothing"
+ ],
+ "scale": "0 fails, 1 partial, 2 meets",
+ "scored_by": "hand, reading all 20 pairs",
+ "items": {
+  "0": {
+   "title": "Aren't scores in the Wasserstein GAN probabilities?",
+   "plain": [
+    2,
+    2,
+    0,
+    2
+   ],
+   "structured": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "1": {
+   "title": "Is AI programming useful in everyday programs?",
+   "plain": [
+    2,
+    2,
+    0,
+    2
+   ],
+   "structured": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "2": {
+   "title": "What is accelerated years in describing the amount of the training time?",
+   "plain": [
+    2,
+    2,
+    1,
+    2
+   ],
+   "structured": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "3": {
+   "title": "What are possible reasons for the validation loss increasing with more data?",
+   "plain": [
+    2,
+    2,
+    0,
+    2
+   ],
+   "structured": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "4": {
+   "title": "SEIF motion update algorithm doubt",
+   "plain": [
+    2,
+    2,
+    0,
+    2
+   ],
+   "structured": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "5": {
+   "title": "Why is it called \"area of union\" when calculating the Intersection over Union?",
+   "plain": [
+    2,
+    2,
+    0,
+    2
+   ],
+   "structured": [
+    2,
+    0,
+    2,
+    2
+   ]
+  },
+  "6": {
+   "title": "Is Prolog still used in AI?",
+   "plain": [
+    2,
+    2,
+    0,
+    2
+   ],
+   "structured": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "7": {
+   "title": "Expected SARSA vs SARSA in \"RL: An Introduction\"",
+   "plain": [
+    2,
+    2,
+    0,
+    2
+   ],
+   "structured": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "8": {
+   "title": "What does the notation $p_t = \\text{max}_{i<t} p_i$ mean in algorithm 1 of the prioritized experience replay paper?",
+   "plain": [
+    2,
+    2,
+    0,
+    2
+   ],
+   "structured": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "9": {
+   "title": "Into which subcategories can reinforcement learning be divided?",
+   "plain": [
+    2,
+    2,
+    1,
+    2
+   ],
+   "structured": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "10": {
+   "title": "In the Markov chain, how are the directions to each successive state defined?",
+   "plain": [
+    2,
+    2,
+    0,
+    2
+   ],
+   "structured": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "11": {
+   "title": "What are the most common deep reinforcement learning algorithms and models apart from DQN?",
+   "plain": [
+    2,
+    2,
+    0,
+    2
+   ],
+   "structured": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "12": {
+   "title": "Generating synthetic time series data with limited data",
+   "plain": [
+    2,
+    2,
+    0,
+    2
+   ],
+   "structured": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "13": {
+   "title": "How close have we come to passing the Turing Test?",
+   "plain": [
+    2,
+    2,
+    0,
+    2
+   ],
+   "structured": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "14": {
+   "title": "How should I take into consideration the number of steps in the reward function?",
+   "plain": [
+    2,
+    2,
+    0,
+    2
+   ],
+   "structured": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "15": {
+   "title": "How is the Jacobian a generalisation of the gradient?",
+   "plain": [
+    2,
+    2,
+    0,
+    2
+   ],
+   "structured": [
+    2,
+    1,
+    2,
+    2
+   ]
+  },
+  "16": {
+   "title": "What is the difference between features and inputs in machine learning?",
+   "plain": [
+    2,
+    2,
+    1,
+    2
+   ],
+   "structured": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "17": {
+   "title": "How to express $v_\\pi(s)$ in terms of $q_\\pi(s,a)$?",
+   "plain": [
+    2,
+    2,
+    1,
+    2
+   ],
+   "structured": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "18": {
+   "title": "Optimizing Max Pooling Algorithm",
+   "plain": [
+    2,
+    2,
+    1,
+    2
+   ],
+   "structured": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "19": {
+   "title": "Data augmentation for very small image datasets",
+   "plain": [
+    2,
+    2,
+    0,
+    2
+   ],
+   "structured": [
+    2,
+    2,
+    2,
+    2
+   ]
+  }
+ },
+ "totals": {
+  "plain": {
+   "per_criterion": [
+    40,
+    40,
+    5,
+    40
+   ],
+   "total": 125,
+   "max": 160
+  },
+  "structured": {
+   "per_criterion": [
+    40,
+    37,
+    40,
+    40
+   ],
+   "total": 157,
+   "max": 160
+  }
+ }
+}
