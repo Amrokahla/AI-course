@@ -1,12 +1,13 @@
 # Part A: the three warm-up snippets.
 
-scores = [[2, 2], [2, 0]]
-print(sum(sum(v) for v in scores))
+spend = [10, 20, 30]
+print(sum(spend) / 3)
+print(sum(spend) / 1)
 
-before = [2, 2, 0, 2]
-after = [2, 0, 2, 2]
-print(sum(before), sum(after))
-print([b - a for a, b in zip(before, after)])
+runs = [1, 1, 3, 9]
+m = sum(runs) / 4
+print(m, m in runs)
 
-votes = ["yes", "yes", "no", "yes", "no"]
-print("distinct:", len(set(votes)))
+fails = 2
+for n in (4, 40):
+    print(n, 100 * fails / n)

@@ -1,0 +1,30 @@
+{
+ "goal": "Answer from the corpus, citing the document you used: is Prolog still used in AI? Search first, then read the most relevant document before answering.",
+ "calls": 2,
+ "steps": 3,
+ "trace": [
+  {
+   "step": 1,
+   "kind": "call",
+   "tool": "search_corpus",
+   "args": {
+    "query": "Prolog still used in AI"
+   },
+   "got": "['Is Prolog still used in AI?', 'Why is Common Lisp, Python and Prolog used in arti', 'Is the expert system still in use today?']"
+  },
+  {
+   "step": 2,
+   "kind": "call",
+   "tool": "read_document",
+   "args": {
+    "doc_id": "ai-se-1531"
+   },
+   "got": "Question: Is Prolog still used in AI?\nAccording to Wikipedia , Prolog ..."
+  },
+  {
+   "step": 3,
+   "kind": "answer",
+   "text": "Yes, Prolog is still used in AI, both in commercial applications and in academic settings:\n\n1. **Commercial Applications / Watson:** Prolog is famously used in IBM Watson for Natural Language Processing (NLP). According to researchers Adam Lally (IBM Watson Research Center) and Paul Fodor (Stony Brook University), Prolog is preferred in this context because it is highly expressive and allows recur"
+  }
+ ]
+}
