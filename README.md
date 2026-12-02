@@ -44,6 +44,7 @@ assistant/
   memory/       context budget, scratchpad, summaries, memory that outlives a run
   servers/      MCP tool servers: the corpus server, a client connection, design and untrusted examples
   multi/        one agent or many: task shapes and the cost of splitting a run
+  unattended/   schedules, once-only actions, checkpoints, approvals, retry caps
 server/         corpus-tools, the standalone MCP server (second portfolio artifact) and its README
 tests/          launches the server as a process and calls every tool
 scripts/
@@ -53,7 +54,7 @@ scripts/
 data/           corpus, chunks, index and evaluation set; runs/ holds recorded agent runs; chroma/ is built locally
 ```
 
-Run every script from the repo root with `python -m scripts.<name>`, e.g. `python -m scripts.e_split_cost`, and `python -m tests.test_server`.
+Run every script from the repo root with `python -m scripts.<name>`, e.g. `python -m scripts.e_resume`, and `python -m tests.test_server`.
 
 ## Branches
 
