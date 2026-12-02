@@ -1,27 +1,27 @@
 # Part A: the three warm-up snippets.
 
-reg = {}
+
+def f(q: str) -> str:
+    """Find things."""
+    return q
 
 
-def tool(f):
-    reg[f.__name__] = f
-    return f
+print(f.__doc__)
 
 
-@tool
-def hello():
-    return "hi"
-
-
-print(list(reg))
-
-
-def f(q: str, n: int = 3):
+class Known(Exception):
     pass
 
 
-print(list(f.__annotations__))
-print(f.__defaults__)
+try:
+    raise Known("say why")
+except Known as e:
+    print("handled:", e)
 
-res = {"ok": False, "text": "boom"}
-print(res["text"] if res["ok"] else "check the flag")
+
+def tool(n: int) -> int:
+    return n * 2
+
+
+for n in (1, 5):
+    print(n, tool(n))

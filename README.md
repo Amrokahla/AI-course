@@ -42,7 +42,9 @@ assistant/
   control/      step ceiling, budget, novelty check, deadline, cancel flag
   verify/       post-conditions, harness, judge, self-correction
   memory/       context budget, scratchpad, summaries, memory that outlives a run
-  servers/      MCP tool servers: the corpus server, a client connection, untrusted examples
+  servers/      MCP tool servers: the corpus server, a client connection, design and untrusted examples
+server/         corpus-tools, the standalone MCP server (second portfolio artifact) and its README
+tests/          launches the server as a process and calls every tool
 scripts/
   setup/        build the ChromaDB store, check the data
   goals.py      the goal the agent scripts work on
@@ -50,7 +52,7 @@ scripts/
 data/           corpus, chunks, index and evaluation set; runs/ holds recorded agent runs; chroma/ is built locally
 ```
 
-Run every script from the repo root with `python -m scripts.<name>`, e.g. `python -m scripts.d_discover`.
+Run every script from the repo root with `python -m scripts.<name>`, e.g. `python -m scripts.e_errors`, and `python -m tests.test_server`.
 
 ## Branches
 
