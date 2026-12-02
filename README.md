@@ -43,3 +43,7 @@ data/           corpus, chunks, index and evaluation set; chroma/ is built local
 ```
 
 Run every script from the repo root with `python -m scripts.<name>`, e.g. `python -m scripts.b_headroom`.
+
+## Branches
+
+Each session has its own branch, `session-11`, `session-12` and so on. Check out the branch for the session you are in: `assistant/` holds everything built so far, and `scripts/` holds that session's runnable steps.
