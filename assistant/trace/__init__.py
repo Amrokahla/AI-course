@@ -1,1 +1,1 @@
-# Recorded agent runs, loaded by name.
+# Traces: one record per agent step, reading recorded runs, and pricing them.
