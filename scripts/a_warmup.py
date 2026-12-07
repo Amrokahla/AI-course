@@ -1,16 +1,21 @@
 # Part A: the three warm-up snippets.
 
-h = []
-for s in "abc":
-    h.append(s)
-    print(len(h), "".join(h))
+seen = {}
+for q in "abaa":
+    if q in seen:
+        print(q, "from memory")
+    else:
+        seen[q] = q.upper()
+print(seen)
 
-h = [1, 2, 3, 4, 5]
-k = 2
-print(h[-k:])
-print(sum(h[-k:]))
+a = (1.0, 0.0)
+b = (0.8, 0.6)
+dot = a[0]*b[0] + a[1]*b[1]
+print(round(dot, 2), dot >= 0.95)
 
-with open("data/n.txt", "w") as f:
-    f.write("seen: 3")
-with open("data/n.txt") as f:
-    print(f.read())
+stored, ttl = 100, 30
+for now in (110, 125, 140):
+    if now - stored < ttl:
+        print(now, "fresh")
+    else:
+        print(now, "expired")

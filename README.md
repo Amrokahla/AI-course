@@ -39,14 +39,15 @@ assistant/
   agent/        corpus tools, tool declarations, the agent loop
   trace/        loading recorded agent runs
   memory/       context budget, scratchpad, summaries, memory that outlives a run
+  cache/        response, semantic, embedding, retrieval, tool-result and session caches
 scripts/
   setup/        build the ChromaDB store, check the data
   goals.py      the goal the agent scripts work on
-  a_ … g_       one runnable step per part of this session
+  a_ … j_       one runnable step per part of this session
 data/           corpus, chunks, index and evaluation set; runs/ holds recorded agent runs; chroma/ is built locally
 ```
 
-Run every script from the repo root with `python -m scripts.<name>`, e.g. `python -m scripts.f_summary`.
+Run every script from the repo root with `python -m scripts.<name>`, e.g. `python -m scripts.d_semantic_cache`.
 
 ## Branches
 
