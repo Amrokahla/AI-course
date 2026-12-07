@@ -1,16 +1,17 @@
 # Part A: the three warm-up snippets.
 
-work = ["a", "b", "c", "d"]
-half = len(work) // 2
-print(work[:half])
-print(work[half:])
+seen = set()
+for job in ("a", "b", "a"):
+    if job in seen:
+        print("skip", job)
+    seen.add(job)
 
-ctx = []
-for s in "abc":
-    ctx.append(s)
-    print(len(ctx), sum(len(c) for c in ctx))
+done = ["search", "read"]
+todo = ["search", "read", "check"]
+print([s for s in todo if s not in done])
 
-note = "found: x"
-full = "found: x, 3 tries"
-print(len(note))
-print(len(full))
+queue = []
+for job in ("read", "send"):
+    if job == "send":
+        queue.append(job)
+print("waiting:", queue)
