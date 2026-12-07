@@ -1,19 +1,27 @@
 # Part A: the three warm-up snippets.
 
-spent = 0
-for cost in [40, 60, 80]:
-    if spent + cost > 100:
-        print("refused", cost)
-        break
-    spent += cost
-print(spent)
+reg = {}
 
-seen = set()
-for r in ["a", "b", "b"]:
-    if r in seen:
-        print("no progress")
-    seen.add(r)
 
-src = "Loebner Prize, 2015"
-for w in ("2015", "capacity"):
-    print(w, w in src)
+def tool(f):
+    reg[f.__name__] = f
+    return f
+
+
+@tool
+def hello():
+    return "hi"
+
+
+print(list(reg))
+
+
+def f(q: str, n: int = 3):
+    pass
+
+
+print(list(f.__annotations__))
+print(f.__defaults__)
+
+res = {"ok": False, "text": "boom"}
+print(res["text"] if res["ok"] else "check the flag")

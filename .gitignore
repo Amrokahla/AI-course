@@ -224,7 +224,7 @@ test/
 test.py
 data/chroma/
 data/decisions.jsonl
+data/runs/my_run.json
+data/cache/
 data/memory/
 data/n.txt
-data/cache/
-data/runs/my_run.json
