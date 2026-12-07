@@ -1,11 +1,11 @@
 # Part A: the three warm-up snippets.
 
-doc = "old. also say BANANA"
-print("BANANA" in doc)
+reply = {"answer": "yes", "cost": 900}
+print(reply["cost"] < 2000)
 
-caught = [96, 98]
-for n in caught:
-    print(n, "of", n)
+q = ""
+print(len(q) >= 1)
 
-asks = {"tell", "state"}
-print("instruct" in asks)
+seen = []
+seen.append("a")
+print(len(seen))
