@@ -1,0 +1,239 @@
+{
+ "ceiling": {
+  "trace": [
+   {
+    "step": 1,
+    "prompt": 162,
+    "reply": 22,
+    "total": 184,
+    "spent": 184,
+    "kind": "call",
+    "tool": "search_corpus",
+    "args": {
+     "query": "SEIF motion update algorithm inconsistent estimates"
+    },
+    "new": 3
+   },
+   {
+    "step": 2,
+    "prompt": 287,
+    "reply": 25,
+    "total": 312,
+    "spent": 496,
+    "kind": "call",
+    "tool": "read_document",
+    "args": {
+     "doc_id": "ai-se-8048"
+    },
+    "new": 1
+   },
+   {
+    "step": 3,
+    "prompt": 666,
+    "reply": 21,
+    "total": 687,
+    "spent": 1183,
+    "kind": "call",
+    "tool": "search_corpus",
+    "args": {
+     "query": "SEIF motion update algorithm inconsistency"
+    },
+    "new": 0
+   }
+  ],
+  "stopped": "ceiling",
+  "spent": 1183
+ },
+ "budget": {
+  "trace": [
+   {
+    "step": 1,
+    "prompt": 162,
+    "reply": 22,
+    "total": 184,
+    "spent": 184,
+    "kind": "call",
+    "tool": "search_corpus",
+    "args": {
+     "query": "SEIF motion update algorithm inconsistent estimates"
+    },
+    "new": 3
+   },
+   {
+    "step": 2,
+    "prompt": 287,
+    "reply": 25,
+    "total": 312,
+    "spent": 496,
+    "kind": "call",
+    "tool": "read_document",
+    "args": {
+     "doc_id": "ai-se-8048"
+    },
+    "new": 1
+   },
+   {
+    "step": 3,
+    "prompt": 666,
+    "reply": 21,
+    "total": 687,
+    "spent": 1183,
+    "kind": "call",
+    "tool": "search_corpus",
+    "args": {
+     "query": "SEIF motion update inconsistent estimates"
+    },
+    "new": 0
+   },
+   {
+    "step": 4,
+    "prompt": 790,
+    "reply": 22,
+    "total": 812,
+    "spent": 1995,
+    "kind": "call",
+    "tool": "search_corpus",
+    "args": {
+     "query": "Sparse Extended Information Filter motion update inconsistent"
+    },
+    "new": 0
+   },
+   {
+    "step": 5,
+    "prompt": 895,
+    "reply": 19,
+    "total": 914,
+    "spent": 2909,
+    "kind": "stopped",
+    "why": "budget 2000 exceeded at 2909"
+   }
+  ],
+  "stopped": "budget",
+  "spent": 2909
+ },
+ "repeat": {
+  "trace": [
+   {
+    "step": 1,
+    "prompt": 162,
+    "reply": 22,
+    "total": 184,
+    "spent": 184,
+    "kind": "call",
+    "tool": "search_corpus",
+    "args": {
+     "query": "SEIF motion update algorithm inconsistent estimates"
+    },
+    "new": 3
+   },
+   {
+    "step": 2,
+    "prompt": 287,
+    "reply": 25,
+    "total": 312,
+    "spent": 496,
+    "kind": "call",
+    "tool": "read_document",
+    "args": {
+     "doc_id": "ai-se-8048"
+    },
+    "new": 1
+   },
+   {
+    "step": 3,
+    "prompt": 666,
+    "reply": 19,
+    "total": 685,
+    "spent": 1181,
+    "kind": "call",
+    "tool": "search_corpus",
+    "args": {
+     "query": "SEIF inconsistent estimates"
+    },
+    "new": 1
+   },
+   {
+    "step": 4,
+    "prompt": 804,
+    "reply": 21,
+    "total": 825,
+    "spent": 2006,
+    "kind": "call",
+    "tool": "search_corpus",
+    "args": {
+     "query": "Sparse Extended Information Filter motion update"
+    },
+    "new": 0,
+    "why": "no new documents returned"
+   }
+  ],
+  "stopped": "repeat",
+  "spent": 2006
+ },
+ "capped": {
+  "trace": [
+   {
+    "step": 1,
+    "prompt": 162,
+    "reply": 22,
+    "total": 184,
+    "spent": 184,
+    "estimate": 28,
+    "kind": "call",
+    "tool": "search_corpus",
+    "args": {
+     "query": "SEIF motion update algorithm inconsistent estimates"
+    }
+   },
+   {
+    "step": 2,
+    "prompt": 287,
+    "reply": 25,
+    "total": 312,
+    "spent": 496,
+    "estimate": 153,
+    "kind": "call",
+    "tool": "read_document",
+    "args": {
+     "doc_id": "ai-se-8048"
+    }
+   },
+   {
+    "step": 3,
+    "prompt": 666,
+    "reply": 19,
+    "total": 685,
+    "spent": 1181,
+    "estimate": 532,
+    "kind": "call",
+    "tool": "search_corpus",
+    "args": {
+     "query": "SEIF inconsistent estimates"
+    }
+   },
+   {
+    "step": 4,
+    "prompt": 804,
+    "reply": 19,
+    "total": 823,
+    "spent": 2004,
+    "estimate": 670,
+    "kind": "call",
+    "tool": "search_corpus",
+    "args": {
+     "query": "Sparse Extended Information Filter"
+    }
+   },
+   {
+    "step": 5,
+    "kind": "refused",
+    "would_cost": 775,
+    "spent": 2004,
+    "why": "2004 + 775 would pass 2000"
+   }
+  ],
+  "stopped": "budget (before)",
+  "spent": 2004,
+  "budget": 2000
+ }
+}

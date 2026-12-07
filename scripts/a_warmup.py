@@ -1,14 +1,16 @@
 # Part A: the three warm-up snippets.
 
-steps = 0
-while steps < 3:
-    steps += 1
-    print("step", steps)
+h = []
+for s in "abc":
+    h.append(s)
+    print(len(h), "".join(h))
 
-call = {"name": "add", "args": {"a": 2, "b": 3}}
-f = {"add": lambda a, b: a + b}
-print(f[call["name"]](**call["args"]))
+h = [1, 2, 3, 4, 5]
+k = 2
+print(h[-k:])
+print(sum(h[-k:]))
 
-out = {"results": ["a", "b"]}
-print("results" in out)
-print(len(out["results"]))
+with open("data/n.txt", "w") as f:
+    f.write("seen: 3")
+with open("data/n.txt") as f:
+    print(f.read())

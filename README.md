@@ -37,14 +37,16 @@ assistant/
   indexes/      HNSW, IVF and IVF-PQ measured against exact search
   patterns/     corrective RAG grading
   agent/        corpus tools, tool declarations, the agent loop
+  trace/        loading recorded agent runs
+  memory/       context budget, scratchpad, summaries, memory that outlives a run
 scripts/
   setup/        build the ChromaDB store, check the data
   goals.py      the goal the agent scripts work on
-  a_ … e_       one runnable step per part of this session
-data/           corpus, chunks, index and evaluation set; chroma/ is built locally
+  a_ … g_       one runnable step per part of this session
+data/           corpus, chunks, index and evaluation set; runs/ holds recorded agent runs; chroma/ is built locally
 ```
 
-Run every script from the repo root with `python -m scripts.<name>`, e.g. `python -m scripts.e_loop`.
+Run every script from the repo root with `python -m scripts.<name>`, e.g. `python -m scripts.f_summary`.
 
 ## Branches
 

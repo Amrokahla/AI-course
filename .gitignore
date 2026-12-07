@@ -224,3 +224,5 @@ test/
 test.py
 data/chroma/
 data/decisions.jsonl
+data/memory/
+data/n.txt
