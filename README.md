@@ -47,6 +47,7 @@ assistant/
   unattended/   schedules, once-only actions, checkpoints, approvals, retry caps
   evalset/      hand-scored rubric read four ways, cheap output signals, regression gates
   observe/      runs as a population: success rate, cost per completion, spread, waste, alerts
+  security/     injection results and significance, a scoped detector, the grant a run needed
 server/         corpus-tools, the standalone MCP server (second portfolio artifact) and its README
 tests/          launches the server as a process and calls every tool
 scripts/
@@ -56,7 +57,7 @@ scripts/
 data/           corpus, chunks, index and evaluation set; runs/ holds recorded agent runs; eval/ the rubric and outputs; chroma/ is built locally
 ```
 
-Run every script from the repo root with `python -m scripts.<name>`, e.g. `python -m scripts.d_cost_per_task`, and `python -m tests.test_server`.
+Run every script from the repo root with `python -m scripts.<name>`, e.g. `python -m scripts.d_replace_or_ride`, and `python -m tests.test_server`.
 
 ## Branches
 
