@@ -1,14 +1,19 @@
 # Part A: the three warm-up snippets.
 
-log = []
-for i in range(3):
-    log.append({"s": i})
-print(log[-1])
-
-rows = [{"t": 10}, {"t": 25}]
-print(sum(r["t"] for r in rows))
+spent = 0
+for cost in [40, 60, 80]:
+    if spent + cost > 100:
+        print("refused", cost)
+        break
+    spent += cost
+print(spent)
 
 seen = set()
-for x in "aba":
-    print(x, x in seen)
-    seen.add(x)
+for r in ["a", "b", "b"]:
+    if r in seen:
+        print("no progress")
+    seen.add(r)
+
+src = "Loebner Prize, 2015"
+for w in ("2015", "capacity"):
+    print(w, w in src)

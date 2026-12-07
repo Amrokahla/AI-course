@@ -1,0 +1,182 @@
+[
+ {
+  "id": 25972,
+  "title": "Aren't scores in the Wasserstein GAN probabilities?",
+  "supported": 5,
+  "abstained": true,
+  "answer": "not in the sources",
+  "verdict": "correct",
+  "why": "all five are about GAN loss; none says whether critic scores are probabilities"
+ },
+ {
+  "id": 2092,
+  "title": "Is AI programming useful in everyday programs?",
+  "supported": 1,
+  "abstained": true,
+  "answer": "not in the sources",
+  "verdict": "debatable",
+  "why": "'what AI software looks like' and the developer-help piece were close enough to try"
+ },
+ {
+  "id": 43128,
+  "title": "What is accelerated years in describing the amount of the training time?",
+  "supported": 1,
+  "abstained": true,
+  "answer": "not in the sources",
+  "verdict": "correct",
+  "why": "'accelerated years' is a specific term; nothing retrieved defines it"
+ },
+ {
+  "id": 39750,
+  "title": "What are possible reasons for the validation loss increasing with more data?",
+  "supported": 2,
+  "abstained": true,
+  "answer": "not in the sources",
+  "verdict": "debatable",
+  "why": "several sources discuss validation loss rising; a grounded answer looks possible"
+ },
+ {
+  "id": 8048,
+  "title": "SEIF motion update algorithm doubt",
+  "supported": 0,
+  "abstained": true,
+  "answer": "not in the sources",
+  "verdict": "correct",
+  "why": "nothing retrieved is about SEIF or its motion update"
+ },
+ {
+  "id": 34705,
+  "title": "Why is it called \"area of union\" when calculating the Intersection over Union?",
+  "supported": 3,
+  "abstained": true,
+  "answer": "not in the sources",
+  "verdict": "correct",
+  "why": "all about using IoU, none about why the union is called that"
+ },
+ {
+  "id": 1531,
+  "title": "Is Prolog still used in AI?",
+  "supported": 3,
+  "abstained": false,
+  "answer": "Prolog is a programming paradigm whose sentences are independent and close to mathematical definitions, but it suffers from being very slow and lacking I/O libraries [3]. Outside of obsolete university courses, it is doubtful that anyone is using Prolog nowadays [3].",
+  "verdict": "correct",
+  "why": "Prolog and Lisp usage pieces genuinely cover it"
+ },
+ {
+  "id": 10798,
+  "title": "Expected SARSA vs SARSA in \"RL: An Introduction\"",
+  "supported": 5,
+  "abstained": false,
+  "answer": "Expected SARSA calculates the TD target over all possible actions using a weighted sum based on the policy, unlike regular SARSA [1][4]. In Sutton and Barto's textbook, Expected SARSA is typically used on-policy, but it becomes an off-policy algorithm if the behavior policy differs from the target p",
+  "verdict": "correct",
+  "why": "two sources are directly about Expected SARSA"
+ },
+ {
+  "id": 12632,
+  "title": "What does the notation $p_t = \\text{max}_{i<t} p_i$ mean in algorithm 1 of the prioritized experience replay paper?",
+  "supported": 3,
+  "abstained": true,
+  "answer": "not in the sources",
+  "verdict": "correct",
+  "why": "prioritized replay is present but that notation is not"
+ },
+ {
+  "id": 22330,
+  "title": "Into which subcategories can reinforcement learning be divided?",
+  "supported": 4,
+  "abstained": false,
+  "answer": "Based on source [5], reinforcement learning algorithms can be categorized into value-based methods, policy gradient methods, imitation learning, and direct future prediction. [5]",
+  "verdict": "correct",
+  "why": "taxonomy and family-tree sources cover the subcategories"
+ },
+ {
+  "id": 18332,
+  "title": "In the Markov chain, how are the directions to each successive state defined?",
+  "supported": 5,
+  "abstained": true,
+  "answer": "not in the sources",
+  "verdict": "debatable",
+  "why": "'what is a Markov chain' partly covers how transitions are defined"
+ },
+ {
+  "id": 20160,
+  "title": "What are the most common deep reinforcement learning algorithms and models apart from DQN?",
+  "supported": 5,
+  "abstained": true,
+  "answer": "not in the sources",
+  "verdict": "debatable",
+  "why": "the family tree and 'what counts as RL' could have listed algorithms"
+ },
+ {
+  "id": 37899,
+  "title": "Generating synthetic time series data with limited data",
+  "supported": 2,
+  "abstained": true,
+  "answer": "not in the sources",
+  "verdict": "correct",
+  "why": "nothing retrieved is about generating synthetic time series"
+ },
+ {
+  "id": 2427,
+  "title": "How close have we come to passing the Turing Test?",
+  "supported": 5,
+  "abstained": false,
+  "answer": "Based on the provided sources, it is unknown whether passing the Turing test implies intelligence, but no AI systems had passed it as of the documented Loebner Prize results up through 2015 [1, 2]. While some chatbots have gained competitive scores using large databases to store and mimic responses,",
+  "verdict": "correct",
+  "why": "Loebner and Turing-test sources cover it; one citation was still fabricated"
+ },
+ {
+  "id": 7057,
+  "title": "How should I take into consideration the number of steps in the reward function?",
+  "supported": 5,
+  "abstained": false,
+  "answer": "To encourage a fast resolution, you can use discounting or set a fixed penalty, such as -1 per time step [3]. Alternatively, you can try increasing the step penalty alongside increasing the reward for reaching the end [5].",
+  "verdict": "correct",
+  "why": "reward-shaping sources answer it directly"
+ },
+ {
+  "id": 21116,
+  "title": "How is the Jacobian a generalisation of the gradient?",
+  "supported": 2,
+  "abstained": true,
+  "answer": "not in the sources",
+  "verdict": "correct",
+  "why": "gradient-representation pieces never relate the Jacobian to the gradient"
+ },
+ {
+  "id": 35506,
+  "title": "What is the difference between features and inputs in machine learning?",
+  "supported": 3,
+  "abstained": true,
+  "answer": "not in the sources",
+  "verdict": "debatable",
+  "why": "the feature-vs-input sources were arguably close enough"
+ },
+ {
+  "id": 21961,
+  "title": "How to express $v_\\pi(s)$ in terms of $q_\\pi(s,a)$?",
+  "supported": 5,
+  "abstained": false,
+  "answer": "$v_\\pi(s)$ can be expressed in terms of $q_\\pi(s, a)$ using the equation $v_\\pi(s) = \\sum_{a \\in \\mathcal{A}(s)} \\pi(a|s)q_\\pi(s, a)$ [4, 5]. Additionally, when a deterministic policy $a = \\pi(s)$ is used, it simplifies to $v_{\\pi}(s) = q_{\\pi}(s,\\pi(s))$ [5].",
+  "verdict": "correct",
+  "why": "state-action value sources give the identity"
+ },
+ {
+  "id": 7294,
+  "title": "Optimizing Max Pooling Algorithm",
+  "supported": 5,
+  "abstained": true,
+  "answer": "not in the sources",
+  "verdict": "debatable",
+  "why": "pooling sources are on topic but the question itself is vague"
+ },
+ {
+  "id": 27757,
+  "title": "Data augmentation for very small image datasets",
+  "supported": 2,
+  "abstained": false,
+  "answer": "Image augmentation can help when dealing with a small dataset [1]. Typical scenarios where data augmentation is needed include having small training or imbalanced datasets [2].",
+  "verdict": "correct",
+  "why": "augmentation sources cover it"
+ }
+]
