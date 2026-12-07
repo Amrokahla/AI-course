@@ -1,17 +1,12 @@
 # Part A: the three warm-up snippets.
 
-seen = set()
-for job in ("a", "b", "a"):
-    if job in seen:
-        print("skip", job)
-    seen.add(job)
+scores = [[2, 2], [2, 0]]
+print(sum(sum(v) for v in scores))
 
-done = ["search", "read"]
-todo = ["search", "read", "check"]
-print([s for s in todo if s not in done])
+before = [2, 2, 0, 2]
+after = [2, 0, 2, 2]
+print(sum(before), sum(after))
+print([b - a for a, b in zip(before, after)])
 
-queue = []
-for job in ("read", "send"):
-    if job == "send":
-        queue.append(job)
-print("waiting:", queue)
+votes = ["yes", "yes", "no", "yes", "no"]
+print("distinct:", len(set(votes)))
